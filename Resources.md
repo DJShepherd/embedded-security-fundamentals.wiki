@@ -289,8 +289,8 @@ to test equality\
 * [Youtube - Breaking AES with ChipWhisperer - Piece of scake (Side Channel Analysis 100)](https://www.youtube.com/watch?v=FktI4qSjzaE)
 * Speculative execution attacks
   * Defenses:
-    * Retpoline: A Software Construct for Preventing Branch-Target-Injection - Google
-    * Retpoline: A Branch Target Injection Mitigation - Intel
+    * [Retpoline: A Software Construct for Preventing Branch-Target-Injection - Google](https://support.google.com/faqs/answer/7625886)
+    * [Retpoline: A Branch Target Injection Mitigation - Intel](https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/retpoline-branch-target-injection-mitigation.html)
   * [Meltdown - Wikipedia](https://en.wikipedia.org/wiki/Meltdown_(security_vulnerability))
   * [Spectre - Wikipedia](https://en.wikipedia.org/wiki/Spectre_(security_vulnerability))
   * [Row Hammer - Wikipedia](https://en.wikipedia.org/wiki/Row_hammer)
