@@ -190,9 +190,9 @@ Container applications are configured with a set of versioned support libraries 
 * Network
 * Bluetooth
 
-## Security and Exploitation
+# Security and Exploitation
 
-### Secure boot, Chain of Trust
+## Secure boot, Chain of Trust
 
 * A secure boot architecture is a general concept with different implementations per chip vendor, platform requirements, etc based around the Chain of Trust methodology
   * Without an HSM, a physical device cannot be truly secure.  If HW cannot authenticate and control boot software, an attacker can create their own malicious boot software for the device.
@@ -208,7 +208,7 @@ Container applications are configured with a set of versioned support libraries 
 * [Secure Boot and Trusted Boot - Windows security | Microsoft Docs](https://docs.microsoft.com/en-us/windows/security/trusted-boot)
 * [Secure Boot and Chain of Trust - KOAN (koansoftware.com)](https://koansoftware.com/secure-boot-and-chain-of-trust)
 
-### Control Flow Integrity (CFI)
+## Control Flow Integrity (CFI)
 
 * [Control Flow Integrity - Wikipedia](https://en.m.wikipedia.org/wiki/Control-flow_integrity)
 * Pointer signing
@@ -219,19 +219,19 @@ Container applications are configured with a set of versioned support libraries 
 * [Shadow stack - Wikipedia](https://en.wikipedia.org/wiki/Shadow_stack)
 * Valid jump/code flow lookup tables
 
-### Core Software Vulnerabilities
+## Core Software Vulnerabilities
 
-#### Buffer Overflows
+### Buffer Overflows
 
 * Different usage/vulnerabilities that usually result from heap vs stack
 * Memory massaging
 
-#### Integer Bugs
+### Integer Bugs
 
 * Overflow/underflow
 * Off-by-one
 
-#### ROP/JOP
+### ROP/JOP
 
 * Defenses: [(Reference: CFI)](Control-Flow-Integrity-(CFI))
 * [Return-oriented programming - Wikipedia](https://en.wikipedia.org/wiki/Return-oriented_programming)
@@ -239,24 +239,24 @@ Container applications are configured with a set of versioned support libraries 
 * [Return to libc - Geeks for Geeks](https://www.geeksforgeeks.org/information-security-return-to-libc)
 * [Jump-Oriented Programming - Grades Fixer](https://gradesfixer.com/free-essay-examples/jump-oriented-programming)
 
-#### Pointer Use After Free (UAF)
+### Pointer Use After Free (UAF)
 
 TODO...
 
-#### Type Confusion
+### Type Confusion
 
 TODO...
 
-#### Race Conditions
+### Race Conditions
 
 TODO...
 
-#### Improper Crypto Implementations
+### Improper Crypto Implementations
 
 * Insecure handling of keys
 * Insecure crypto operation usage
 
-#### Sensitive Information Leak
+### Sensitive Information Leak
 
 * Crypto keys/material
 * Authentication credentials/passwords
@@ -297,7 +297,7 @@ to test equality\
   * [Spoiler - Wikipedia](https://en.wikipedia.org/wiki/Spoiler_(security_vulnerability))
   * [Zenbleed - lock.cmpxchg8b](https://lock.cmpxchg8b.com/zenbleed.html)
 
-### Fault Injection/"Glitching"
+## Fault Injection/"Glitching"
 
 * Defenses
   * [(Reference: CFI)](Control-Flow-Integrity-(CFI))
@@ -318,11 +318,11 @@ to test equality\
 * [Software-Based Fault Injection Countermeasures (Part 2/3) – NCC Group Research](https://research.nccgroup.com/2021/07/08/software-based-fault-injection-countermeasures-part-2-3)
 * [Alternative Approaches for Fault Injection Countermeasures (Part 3/3) – NCC Group Research](https://research.nccgroup.com/2021/07/09/alternative-approaches-for-fault-injection-countermeasures-part-3-3)
 
-### Additional References
+## Additional References
 
 * [Youtube - Guarding Against Physical Attacks: The Xbox One Story - Tony Chen, Microsoft](https://www.youtube.com/watch?v=U7VwtOrwceo)
 
-### Reverse Engineering
+## Reverse Engineering
 
 * Binary reversing
   * Getting familiar with standard tools (Ghidra, IDA, Hopper, etc)
@@ -337,7 +337,7 @@ to test equality\
   * Intercepting traffic from insecure com channel
   * Dumping flash chips
 
-### Security Automation Tooling
+## Security Automation Tooling
 
 * Automation tooling is not a fast fix solution.  While blindly throwing tools at software can yield some results, the best results come from consideration of threat models, high-risk software components, pros-cons of different automation tools, etc in order to precisely test the security promises and entry points of the system.
 * Static analysis
@@ -345,7 +345,7 @@ to test equality\
 * Fuzzing
 * Emulation
 
-### Exploit/Rootkit Development
+## Exploit/Rootkit Development
 
 * Identifying potential entry points
   * Protocol/peripheral exploitation (USB, network stack, etc)
@@ -361,7 +361,7 @@ to test equality\
     * Payloads/files from compromised services
 * Chaining vulnerabilities in different software components to traverse the system/elevate privileges
 
-### Attestation
+## Attestation
 
 * Attestation concepts
 * Evading detections/forging attestation responses
