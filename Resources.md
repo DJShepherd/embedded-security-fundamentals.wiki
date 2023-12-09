@@ -238,6 +238,7 @@ Container applications are configured with a set of versioned support libraries 
 * [Return-to-libc attack - Wikipedia](https://en.wikipedia.org/wiki/Return-to-libc_attack)
 * [Return to libc - Geeks for Geeks](https://www.geeksforgeeks.org/information-security-return-to-libc)
 * [Jump-Oriented Programming - Grades Fixer](https://gradesfixer.com/free-essay-examples/jump-oriented-programming)
+* [NOP Slide](https://en.wikipedia.org/wiki/NOP_slide)
 
 ### Pointer Use After Free (UAF)
 
