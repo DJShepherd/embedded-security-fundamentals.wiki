@@ -89,7 +89,7 @@
       * Ring/EL 4/3, User Mode
 * Interrupt Service Routine (ISR)
   * [Interrupt Handler - Wikipedia](https://en.wikipedia.org/wiki/Interrupt_handler)
-* CPU ISR/exception table
+* CPU ISR/exception/trap table/vector
 * Maskable vs unmaskable interrupt
 * [Interrupt request (PC architecture) - Wikipedia](https://en.wikipedia.org/wiki/Interrupt_request_(PC_architecture))
 * [Privileged and Non-Privileged Instructions in Operating System - Geeks for Geeks](https://www.geeksforgeeks.org/privileged-and-non-privileged-instructions-in-operating-system)
