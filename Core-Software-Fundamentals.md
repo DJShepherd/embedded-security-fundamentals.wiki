@@ -60,8 +60,9 @@
 * Software interrupts
   * Intentially triggered interrupts (BREAK, INT, signal, etc)
   * Exceptions/faults
-  * syscalls: [Introduction of System Call - Geeks for Geeks](https://www.geeksforgeeks.org/introduction-of-system-call)
+  * syscalls
     * Common design patterns of passing arguments to syscalls
+  * [Introduction of System Call - Geeks for Geeks](https://www.geeksforgeeks.org/introduction-of-system-call)
 * Hardware interrupts
   * [Programmable interrupt controller - Wikipedia](https://en.wikipedia.org/wiki/Programmable_interrupt_controller)
 * Privilege Levels
@@ -86,7 +87,8 @@
     * Least privileged
       * User space
       * Ring/EL 4/3, User Mode
-* Interrupt Service Routine (ISR) (Interrupt Handler): [Interrupt Handler - Wikipedia](https://en.wikipedia.org/wiki/Interrupt_handler)
+* Interrupt Service Routine (ISR)
+  * [Interrupt Handler - Wikipedia](https://en.wikipedia.org/wiki/Interrupt_handler)
 * CPU ISR/exception table
 * Maskable vs unmaskable interrupt
 * [Interrupt request (PC architecture) - Wikipedia](https://en.wikipedia.org/wiki/Interrupt_request_(PC_architecture))
