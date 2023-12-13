@@ -31,6 +31,7 @@
 * Security Features
   * ASLR: [Address Space Layout Randomization - Wikipedia](https://en.wikipedia.org/wiki/Address_space_layout_randomization)
   * "No Execute" permission: [NX Bit - Wikipedia](https://en.wikipedia.org/wiki/NX_bit)
+    * Known on Windows as DEP
   * Page Table Entry locking: HW or SW enforced protection to prevent unintended external modifications.
 
 ## Assembly
