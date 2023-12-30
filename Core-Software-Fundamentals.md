@@ -12,7 +12,7 @@
   * Code directly translates to machine code (as opposed to high level language intermediate bytecode)
   * Allows for fine control of the software stack, design, CPU, etc
 * However, because of the open-endedness of control given to developers, it is much more prone to bugs, and thus, security vulnerabilities.
-* More modern languages have been emerging to tackle removing the most common and critical of vulnerabilities since the language is secure, by design.
+* More modern languages have been emerging to tackle removing the most common and critical of vulnerabilities since the language is secure, by design, with things like garbage collection, length constrained array buffers, etc.
   * Rust (most upcoming and popular amongst security driven embedded projects)
   * Ada
   * Lua
