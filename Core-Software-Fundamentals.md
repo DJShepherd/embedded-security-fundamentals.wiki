@@ -1,9 +1,21 @@
-# C/C++ Translation to Machine Code
+# Programming Languages
+## C/C++ Translation to Machine Code
 
 * Pointers, memory access, data/structure layout, etc
 * C++ VTables
   * General implementations under the hood
   * [The virtual table – Learn C++ (learncpp.com)](https://www.learncpp.com/cpp-tutorial/the-virtual-table)
+
+## Safety Proven Languages
+* C and C++ has been the most popular languages for embedded and low level applications for a while since:
+  * The language is meant to be platform agnostic
+  * Code directly translates to machine code (as opposed to high level language intermediate bytecode)
+  * Allows for fine control of the software stack, design, CPU, etc
+* However, because of the open-endedness of control given to developers, it is much more prone to bugs, and thus, security vulnerabilities.
+* More modern languages have been emerging to tackle removing the most common and critical of vulnerabilities since the language is secure, by design.
+  * Rust (most upcoming and popular amongst security driven embedded projects)
+  * Ada
+  * Lua
 
 # CPU fundamentals
 
