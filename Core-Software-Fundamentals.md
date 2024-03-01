@@ -129,12 +129,6 @@
 * [Trusted Execution Environments and Arm TrustZone | Azeria Labs (azeria-labs.com)](https://azeria-labs.com/trusted-execution-environments-tee-and-trustzone)
 * [Arm TrustZone explained (microcontrollertips.com)](https://www.microcontrollertips.com/embedded-security-brief-arm-trustzone-explained)
 
-## Main Memory Encryption
-* Modern CPU's on Cloud infrastructure have HW extensions to securely isolate VM's from the Hypervisor with an integrated crypto engine on main memory I/O.
-* After the HV configures and deploys the VM, the VM becomes a black box to the HV such that the HV can only see the encrypted bytes of the VM memory.
-* [AMD SEV (PDF)](https://www.amd.com/content/dam/amd/en/documents/epyc-business-docs/solution-briefs/amd-secure-encrypted-virtualization-solution-brief.pdf)
-* [Intel SGX vs TDX](https://www.canarybit.eu/intel-sgx-vs-tdx-what-is-the-difference/)
-
 ## Hypervisor
 
 * Multi OS system
@@ -165,6 +159,13 @@ Container applications are configured with a set of versioned support libraries 
 * Popular modern host OS’ have containerization support that help with security and isolation, such as a sandbox environment (isolated view of files, system resources, etc) and fine-grained permissions (accessible socket ports, files, system resources, etc).
 * Because it runs in the context of a shared host OS, any vulnerable or malicious container application can put the system at risk of compromising the host and all other containers, resources, etc.  If the host OS provides containerization features, this would require using an exploit to break out of the container sandbox to gain system level access (“container/sandbox escape”).
 * Security can be comparable to a Type 2 hypervisor where the hypervisor runs in the host OS.  The main difference is that containers will interact with the host OS kernel while applications in a VM will interact with the hosted VM kernel.  Container Escape is comparable to VM Escape.
+
+## VM Protection from Hypervisor
+
+* Modern CPU's on Cloud infrastructure have HW extensions to securely isolate VM's from the HV with an integrated crypto engine on main memory bus.
+* After the HV configures and deploys the VM, the VM becomes a black box to the HV such that the HV can only see the encrypted bytes of the VM memory.
+* [AMD SEV (PDF)](https://www.amd.com/content/dam/amd/en/documents/epyc-business-docs/solution-briefs/amd-secure-encrypted-virtualization-solution-brief.pdf)
+* [Intel SGX vs TDX](https://www.canarybit.eu/intel-sgx-vs-tdx-what-is-the-difference)
 
 # System Boot, Drivers
 
