@@ -129,6 +129,12 @@
 * [Trusted Execution Environments and Arm TrustZone | Azeria Labs (azeria-labs.com)](https://azeria-labs.com/trusted-execution-environments-tee-and-trustzone)
 * [Arm TrustZone explained (microcontrollertips.com)](https://www.microcontrollertips.com/embedded-security-brief-arm-trustzone-explained)
 
+## Main Memory Encryption
+* Modern CPU's on Cloud infrastructure have HW extensions to securely isolate VM's from the Hypervisor with an integrated crypto engine on main memory I/O.
+* After the HV configures and deploys the VM, the VM becomes a black box to the HV such that the HV can only see the encrypted bytes of the VM memory.
+* [AMD SEV (PDF)](https://www.amd.com/content/dam/amd/en/documents/epyc-business-docs/solution-briefs/amd-secure-encrypted-virtualization-solution-brief.pdf)
+* [Intel SGX vs TDX](https://www.canarybit.eu/intel-sgx-vs-tdx-what-is-the-difference/)
+
 ## Hypervisor
 
 * Multi OS system
